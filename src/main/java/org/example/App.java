@@ -2,11 +2,16 @@ package org.example;
 
 public class App {
     public static void main(String[] args) {
+
+        String name;
+
+        // If user provides argument
         if (args.length > 0) {
-            String name = args[0];
-            System.out.println("Hello, " + name + "!");
+            name = args[0];
         } else {
-            System.out.println("Hello, Guest!");
+            name = "World"; // default value
         }
+
+        System.out.println("Hello, " + name + "!");
     }
 }
