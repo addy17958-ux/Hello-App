@@ -8,18 +8,11 @@ public class App {
             System.out.println("Hello, World!");
         } else {
 
-            String result = "";
+            // Join all names with ", "
+            String joinedNames = String.join(", ", args);
 
-            // Enhanced for loop to build string
-            for (String name : args) {
-                result += name + ", ";
-            }
-
-            // Remove trailing ", " using substring
-            result = result.substring(0, result.length() - 2);
-
-            // Final output
-            System.out.println("Hello, " + result + "!");
+            // Print greeting
+            System.out.println("Hello, " + joinedNames + "!");
         }
     }
 }
