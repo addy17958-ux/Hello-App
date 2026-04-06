@@ -7,10 +7,19 @@ public class App {
         if (args.length == 0) {
             System.out.println("Hello, World!");
         } else {
-            // Enhanced for loop (for-each)
+
+            String result = "";
+
+            // Enhanced for loop to build string
             for (String name : args) {
-                System.out.println("Hello, " + name + "!");
+                result += name + ", ";
             }
+
+            // Remove trailing ", " using substring
+            result = result.substring(0, result.length() - 2);
+
+            // Final output
+            System.out.println("Hello, " + result + "!");
         }
     }
 }
