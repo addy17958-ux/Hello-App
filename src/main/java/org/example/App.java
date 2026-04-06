@@ -3,15 +3,14 @@ package org.example;
 public class App {
     public static void main(String[] args) {
 
-        String name;
-
-        // If user provides argument
-        if (args.length > 0) {
-            name = args[0];
+        // If no arguments → default
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
         } else {
-            name = "World"; // default value
+            // Loop through all names
+            for (String name : args) {
+                System.out.println("Hello, " + name + "!");
+            }
         }
-
-        System.out.println("Hello, " + name + "!");
     }
 }
